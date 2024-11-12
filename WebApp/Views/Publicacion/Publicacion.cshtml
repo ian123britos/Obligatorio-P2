@@ -1,5 +1,4 @@
-﻿
-@* primero voy a tener que vincular mi clase publicacion con un using*@
+﻿@* primero voy a tener que vincular mi clase publicacion con un using*@
 @using Dominio
 
 <h1>Lista de Publicaciones</h1>
@@ -9,7 +8,6 @@
 <table class="table table-striped table-secondary">
     <tr>
         <th>Nombre de la Publicacion</th>
-        @*//psdasdepito*@
         <th>Estado de la Publicacion</th>
         <th>Fecha de la Publicacion</th>
         <th>Fecha de Finalizacion de la publicacion</th>
@@ -22,31 +20,31 @@
             <td>@p.Estado</td>
             <td>@p.FechaPubli</td>
             <td>@p.FechaFinalizacion</td>
-          @* cuando de click en comprar me va a llevar a el iactionresult privacy *@
-          
+            @* cuando de click en comprar me va a llevar a el iactionresult privacy *@
+
             <td>@Html.ActionLink("Comprar", "CompraFinalizada", new { Id = p.Id })</td>@* aca creo el boton para realizar la compra de la venta *@
-            
+
         </tr>
     }
 </table>
 @* ASI SE CREA UNA BUENA TABLA - FIJATE ARRIBA *@
 
-<br/>
+<br />
 
 
 <h3>Ofertar subastas</h3>
 <table class="table table-striped table-dark">
     <tr>
         <th>Nombre de la Subasta</th>
-        <th>Estado de la Subasta</th>   
+        <th>Estado de la Subasta</th>
         <th>Fecha de la publicacion de la Subasta</th>
         <th>Oferta mas alta de la Subasta</th>
         <th>Fecha de finalizacion de la Subasta</th>
     </tr>
     @foreach (Publicacion p in ViewBag.TodasLasPublicacionesSubastas)
     {
-     <tr>
-         <td>@p.NombreP</td>
+        <tr>
+            <td>@p.NombreP</td>
             <td>@p.Estado</td>
             <td>@p.FechaPubli</td>
             @* //aca necesito llamar a mi OfertaMasAlta();*@
@@ -55,7 +53,7 @@
             <td>@Html.ActionLink("Cerrar", "CierreDeSubasta", new { Id = p.Id })</td>@* aca creo el boton para realizar la compra de la venta *@
 
             @* aca necesito un boton que diga ofertar, para poder hacer una oferta *@
-     </tr>
+        </tr>
     }
 
 
