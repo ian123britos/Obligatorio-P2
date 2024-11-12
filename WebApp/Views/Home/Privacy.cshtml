@@ -1,0 +1,23 @@
+﻿@using Dominio
+<h1>Iniciar sesion</h1>
+
+
+<table method="post" class="table table-bordered">
+    <tr>
+        <th>Nombre del cliente</th>
+        <th>Apellido del cliente</th>
+        <th>Email del cliente</th>
+        <th>Saldo de Billetera del cliente</th>
+    </tr>
+
+@foreach (Cliente cli in ViewBag.TodosLosClientesInclusoRecienRegistrados)
+{
+    <tr>
+        <td>@cli.NombreU</td>
+        <td>@cli.ApellidoU</td>
+        <td>@cli.EmailU</td>
+        <td>@cli.SaldoBilletera</td>
+        <td>@Html.ActionLink("Editar","edit", new {id = cli.Id})</td>
+    </tr>
+}
+</table>

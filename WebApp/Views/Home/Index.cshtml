@@ -1,0 +1,25 @@
+﻿@model Dominio.Cliente //llamo al model cliente para que sepa que estoy hablando del cliente
+
+<h1 class="text-center">Registrarse</h1>
+
+<form method= "post" class="text-center">
+    <span>Ingrese su Nombre</span></br >
+    <input type="text" name="NombreU" /></br >
+
+    <span>Ingrese su Apellido</span></br >
+    <input type="text" name="ApellidoU" /></br >
+
+    <span>Ingrese un Email</span></br >
+    <input type="email" name="EmailU" /></br >
+
+    <span>Ingrese una Contraseña</span></br >
+    <input type="password" name="PwdU" /></br >
+    <br />
+
+    <input type="submit" value="Registrarse"/>@* //cuando se da click en submit va por Post asique para eso es el segundo IActionResult del controller *@
+    </br>
+</form>
+
+@* muestro mensaje de usuario creado correctamente *@
+
+<p class="text-center alert-danger">@ViewBag.msj</p> 

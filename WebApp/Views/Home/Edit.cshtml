@@ -1,0 +1,20 @@
+﻿@model Dominio.Cliente
+<h1>Editar Cliente</h1>
+<form method="post" class="text-center">
+    <span>Ingrese su Nombre</span></br >
+    <input type="text" asp-for="NombreU" /></br >
+
+    <span>Ingrese su Apellido</span></br >
+    <input type="text" asp-for="ApellidoU" /></br >
+
+    <span>Ingrese un Email</span></br >
+    <input type="email" asp-for="EmailU" /></br > @*  //uso el asp-for ya que cuando click en editar este ya me trae los datos actuales *@
+
+    <span>Agregar Saldo</span><br />
+    <input type="number" asp-for="SaldoBilletera" /><br />
+    <br />
+    <input type="submit" value="Modificar" />@* //cuando se da click en submit va por Post asique para eso es el segundo IActionResult del controller *@
+    </br>
+</form>
+
+<p class="text-center alert-danger">@ViewBag.msj</p>
